@@ -3,7 +3,9 @@
 تطبيق أندرويد (Kotlin + Jetpack Compose + Material 3 RTL) لمسح شيتات التقييمات والدرجات المدرسية باللغة العربية، وتنفيذ العمليات الحسابية (جمع، متوسط، طرح، ضرب، قسمة، تحويل، ترتيب، نسبة النجاح) عبر **محادثة ذكية باللغة العربية**.
 
 ## التحميل المباشر (Android APK)
-يمكنك تحميل أحدث نسخة مباشرة من صفحة [Releases](../../releases/latest) وتثبيت ملف `Rasid-v1.0.0.apk` على هاتفك الأندرويد.
+حمّل أحدث نسخة مباشرة على هاتفك الأندرويد: **[تحميل Rasid-v1.0.0.apk (31 MB)](https://github.com/ahmedelsayed171453-prog/rasid-grade-scanner/raw/dist/Rasid-v1.0.0.apk)**
+
+أو تصفّح [صفحة الإصدار v1.0.0](https://github.com/ahmedelsayed171453-prog/rasid-grade-scanner/releases/tag/v1.0.0).
 
 > **متطلبات التشغيل:** Android 7.0 (API 24) أو أحدث — معالجات `arm64-v8a` و `armeabi-v7a`.
 
